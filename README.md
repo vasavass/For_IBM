@@ -3,7 +3,7 @@
 ## Description
 This backend application processes user comments and determines if a comment should be escalated into a support ticket. When a comment is submitted, it is saved in the database and sent to an AI model hosted on Hugging Face. If the AI identifies a real issue or request, it automatically creates a ticket with an assigned title, summary, category, and priority.
 
-## 🛠 Tech Stack
+## Tech Stack
 * **Java:** 21
 * **Framework:** Spring Boot 4.0.5 (Web, Data JPA, Validation)
 * **Database:** H2 Database (In-Memory)
