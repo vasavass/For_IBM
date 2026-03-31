@@ -1,6 +1,6 @@
 # AI Support Triage System (PulseDesk)
 
-## 📌 Description
+## Description
 This backend application processes user comments and determines if a comment should be escalated into a support ticket. When a comment is submitted, it is saved in the database and sent to an AI model hosted on Hugging Face. If the AI identifies a real issue or request, it automatically creates a ticket with an assigned title, summary, category, and priority.
 
 ## 🛠 Tech Stack
@@ -11,7 +11,7 @@ This backend application processes user comments and determines if a comment sho
 * **HTTP Client:** Spring `RestClient`
 * **JSON Processing:** Jackson (`ObjectMapper`)
 
-## 🚀 How to Run the Project Locally
+## How to Run the Project Locally
 
 ### 1. Configure the Hugging Face API Key
 The application requires an API key to call the Hugging Face Chat Completions endpoint.
@@ -32,7 +32,7 @@ You can run the project in two ways. No database installation is required as H2 
 mvn spring-boot:run
 ```
 
-## 📡 API Endpoints
+##  API Endpoints
 
 ### 1. Submit a comment for AI analysis
 * **Method:** `POST`
@@ -53,6 +53,6 @@ mvn spring-boot:run
 * **Method:** `GET`
 * **URL:** `/tickets/{id}`
 
-## 💡 Implementation Notes
+## Implementation Notes
 * **Custom LLM Response Parsing:** Large Language Models often return markdown wrappers or conversational text alongside the requested JSON. To ensure stability, a custom JSON extractor was implemented to strip out extraneous text before passing the payload to Jackson's `ObjectMapper`.
 * **Project Structure:** By agreement with the recruiter to expedite the test assignment delivery, a flat package structure is used without a deep base package hierarchy.
