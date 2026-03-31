@@ -1,0 +1,11 @@
+POST http://localhost:8080/comments
+Content-Type: application/json
+
+{
+  "text": "The app crashes when I try to open the settings menu. Please help!"
+}
+###
+GET http://localhost:8080/tickets
+
+###
+GET http://localhost:8080/tickets/1
